@@ -1,16 +1,8 @@
 [drawio based editor link](https://github.com/jgraph/drawio/wiki/Building)
+
 Building
 jdittrich edited this page on Oct 21, 2016 · 5 revisions
- Pages 6
-Home
-Building
-Embed Diagrams
-Embed Diagrams!
-Extensions
-Translations
-Clone this wiki locally
 
-	 Clone in Desktop
 Building draw.io
 
 draw.io consists of two parts, currently. The main part is the client-side JavaScript code. You can create the minified JavaScript using the default "all" task of the Ant build.xml file which you can execute by running ant in the etc/build folder of the repo.
