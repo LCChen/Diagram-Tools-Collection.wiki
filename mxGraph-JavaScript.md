@@ -1,6 +1,6 @@
 <html>
 <head>
-	<title>JavaScript Diagram Editor</title>
+    JavaScript Diagram Editor
     <link rel="stylesheet" href="../docs/css/manual-styles.css">
     <link rel="stylesheet" href="../docs/css/manual-colors.css">
 </head>
