@@ -3,5 +3,5 @@ Welcome to the Diagram-Tools-Collection wiki!
 ## [A DrawIo based Tools](https://github.com/LCChen/Diagram-Tools-Collection/wiki/DrawIo-based-Diagram-Tools)
 
 
-
+## [LucidChart for Confluence](https://marketplace.atlassian.com/plugins/com.lucidchart.onprem.confluence.plugins.lucid-onprem-confluence/server/pricing)
 ## Others
