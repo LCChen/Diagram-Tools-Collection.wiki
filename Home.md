@@ -4,4 +4,6 @@ Welcome to the Diagram-Tools-Collection wiki!
 
 
 ## [LucidChart for Confluence](https://marketplace.atlassian.com/plugins/com.lucidchart.onprem.confluence.plugins.lucid-onprem-confluence/server/overview)
+
+## [Graviz based solution for Confluence](https://marketplace.atlassian.com/plugins/com.atlassian.confluence.extra.graphviz/server/overview)
 ## Others
