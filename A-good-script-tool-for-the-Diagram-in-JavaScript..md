@@ -1,7 +1,7 @@
 For design, we need to draw the message sequence chart a lot to show the dynamics of the system, thus we need a tool. Visio would be the best tool for this, but unfortunately, it is not available for us. 
 Here is another tools called mscgen, which is java script based. 
 
-https://github.com/sverweij/state-machine-cat (State Machine Viewer). 
+https://github.com/sverweij/state-machine-cat (State Machine Viewer)
 https://mscgen.js.org (https://github.com/sverweij/mscgen_js) 
 https://github.com/jgraph/drawio/wiki/Building
 
